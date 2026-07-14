@@ -10,6 +10,7 @@ metadata:
       title: App Repository
       icon: github
   annotations:
+    github.com/project-slug: hhasebe-demo-org1/rhdh-helloworld2
     backstage.io/kubernetes-label-selector: 'app=helloworld2'
     backstage.io/kubernetes-namespace: helloworld2
     backstage.io/source-location: url:https://github.com/hhasebe-demo-org1/rhdh-helloworld2
